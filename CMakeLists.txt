@@ -6,4 +6,5 @@ project(unit4_app)
 target_sources(app PRIVATE
 	src/main.c
 	src/dm4310_motor.c
+	src/linkage_kinematics.c
 )
